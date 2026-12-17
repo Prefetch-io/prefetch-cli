@@ -2,6 +2,7 @@
   "name": "@prefetch/cli",
   "version": "0.1.0",
   "description": "Scrape websites and retrieve company data from your terminal",
+  "license": "MIT",
   "repository": "github:Prefetch-io/prefetch-cli",
   "type": "module",
   "bin": {

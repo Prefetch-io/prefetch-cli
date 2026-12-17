@@ -40,3 +40,7 @@ echo '{"skip":10,"limit":10}' | prefetch crawl-status "$JOB_ID" --input -
 Run `prefetch --help` for the full list. Commands including `delete-monitor`, `cancel-crawl`, `cancel-batch`, `close-browser`, and `rotate-logo-token` take effect immediately. Keep token output out of CI logs.
 
 The CLI uses `https://api.prefetch.io` with a 120-second timeout. Set `PREFETCH_BASE_URL` only for a trusted API server. Run `npm test` for offline tests.
+
+## License
+
+[MIT](LICENSE)
