@@ -1,0 +1,19 @@
+{
+  "name": "@prefetch/cli",
+  "version": "0.1.0",
+  "description": "Scrape websites and retrieve company data from your terminal",
+  "repository": "github:Prefetch-io/prefetch-cli",
+  "type": "module",
+  "bin": {
+    "prefetch": "bin/prefetch.mjs"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
